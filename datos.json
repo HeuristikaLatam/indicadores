@@ -1,29 +1,29 @@
 {
-  "generado": "2026-11-30T20:45:59.196313+00:00",
+  "generado": "2026-12-01T09:10:21.588887+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1033.62,
-      "fecha": "2026-11-30T03:00:00.000Z"
+      "valor": 1034.97,
+      "fecha": "2026-12-01T03:00:00.000Z"
     },
     "euro": {
       "nombre": "Euro",
       "unidad": "Pesos",
-      "valor": 1130.63,
-      "fecha": "2026-11-30T03:00:00.000Z"
+      "valor": 1125.21,
+      "fecha": "2026-12-01T03:00:00.000Z"
     },
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41439.89,
-      "fecha": "2026-11-30T03:00:00.000Z"
+      "valor": 41446.78,
+      "fecha": "2026-12-01T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
       "unidad": "Pesos",
-      "valor": 72440,
-      "fecha": "2026-11-01T03:00:00.000Z"
+      "valor": 72802,
+      "fecha": "2026-12-01T03:00:00.000Z"
     },
     "ipc": {
       "nombre": "Indice de Precios al Consumidor (IPC)",
@@ -35,7 +35,7 @@
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.5,
-      "fecha": "2026-11-30T03:00:00.000Z"
+      "fecha": "2026-12-01T03:00:00.000Z"
     },
     "imacec": {
       "nombre": "Imacec",
@@ -52,14 +52,14 @@
     "libra_cobre": {
       "nombre": "Libra de Cobre",
       "unidad": "Dólar",
-      "valor": 5.38,
-      "fecha": "2026-11-30T03:00:00.000Z"
+      "valor": 5.56,
+      "fecha": "2026-12-01T03:00:00.000Z"
     },
     "bitcoin": {
       "nombre": "Bitcoin",
       "unidad": "Dólar",
-      "valor": 60383.43,
-      "fecha": "2026-11-25T03:00:00.000Z"
+      "valor": 78242.98,
+      "fecha": "2026-11-01T03:00:00.000Z"
     }
   },
   "historico_macro": {
@@ -497,6 +497,54 @@
         "valor": 704.238
       },
       {
+        "periodo": "2016-01",
+        "valor": 721.948
+      },
+      {
+        "periodo": "2016-02",
+        "valor": 704.0848
+      },
+      {
+        "periodo": "2016-03",
+        "valor": 682.0677
+      },
+      {
+        "periodo": "2016-04",
+        "valor": 669.9324
+      },
+      {
+        "periodo": "2016-05",
+        "valor": 681.8705
+      },
+      {
+        "periodo": "2016-06",
+        "valor": 681.0719
+      },
+      {
+        "periodo": "2016-07",
+        "valor": 657.5671
+      },
+      {
+        "periodo": "2016-08",
+        "valor": 658.8905
+      },
+      {
+        "periodo": "2016-09",
+        "valor": 668.6324
+      },
+      {
+        "periodo": "2016-10",
+        "valor": 663.9221
+      },
+      {
+        "periodo": "2016-11",
+        "valor": 666.1176
+      },
+      {
+        "periodo": "2016-12",
+        "valor": 667.1681
+      },
+      {
         "periodo": "2017-01",
         "valor": 661.1943
       },
@@ -927,6 +975,54 @@
       {
         "periodo": "2025-12",
         "valor": 916.163
+      },
+      {
+        "periodo": "2026-01",
+        "valor": 883.9657
+      },
+      {
+        "periodo": "2026-02",
+        "valor": 862.02
+      },
+      {
+        "periodo": "2026-03",
+        "valor": 909.8932
+      },
+      {
+        "periodo": "2026-04",
+        "valor": 897.8862
+      },
+      {
+        "periodo": "2026-05",
+        "valor": 897.6379
+      },
+      {
+        "periodo": "2026-06",
+        "valor": 903.3843
+      },
+      {
+        "periodo": "2026-07",
+        "valor": 930.97
+      },
+      {
+        "periodo": "2026-08",
+        "valor": 917.6633
+      },
+      {
+        "periodo": "2026-09",
+        "valor": 947.2671
+      },
+      {
+        "periodo": "2026-10",
+        "valor": 982.2776
+      },
+      {
+        "periodo": "2026-11",
+        "valor": 999.2367
+      },
+      {
+        "periodo": "2026-12",
+        "valor": 1034.97
       }
     ],
     "euro": [
@@ -1121,6 +1217,54 @@
       {
         "periodo": "2010-12",
         "valor": 626.899
+      },
+      {
+        "periodo": "2011-01",
+        "valor": 653.1738
+      },
+      {
+        "periodo": "2011-02",
+        "valor": 649.603
+      },
+      {
+        "periodo": "2011-03",
+        "valor": 671.4252
+      },
+      {
+        "periodo": "2011-04",
+        "valor": 680.0085
+      },
+      {
+        "periodo": "2011-05",
+        "valor": 671.2464
+      },
+      {
+        "periodo": "2011-06",
+        "valor": 675.6576
+      },
+      {
+        "periodo": "2011-07",
+        "valor": 661.5629
+      },
+      {
+        "periodo": "2011-08",
+        "valor": 669.0759
+      },
+      {
+        "periodo": "2011-09",
+        "valor": 667.3919
+      },
+      {
+        "periodo": "2011-10",
+        "valor": 700.0274
+      },
+      {
+        "periodo": "2011-11",
+        "valor": 690.6081
+      },
+      {
+        "periodo": "2011-12",
+        "valor": 680.9781
       },
       {
         "periodo": "2012-01",
@@ -1603,6 +1747,54 @@
         "valor": 959.4676
       },
       {
+        "periodo": "2022-01",
+        "valor": 931.0624
+      },
+      {
+        "periodo": "2022-02",
+        "valor": 915.8025
+      },
+      {
+        "periodo": "2022-03",
+        "valor": 880.8722
+      },
+      {
+        "periodo": "2022-04",
+        "valor": 882.2605
+      },
+      {
+        "periodo": "2022-05",
+        "valor": 897.3273
+      },
+      {
+        "periodo": "2022-06",
+        "valor": 906.7705
+      },
+      {
+        "periodo": "2022-07",
+        "valor": 971.5124
+      },
+      {
+        "periodo": "2022-08",
+        "valor": 915.8823
+      },
+      {
+        "periodo": "2022-09",
+        "valor": 911.641
+      },
+      {
+        "periodo": "2022-10",
+        "valor": 940.5063
+      },
+      {
+        "periodo": "2022-11",
+        "valor": 935.6114
+      },
+      {
+        "periodo": "2022-12",
+        "valor": 925.8929
+      },
+      {
         "periodo": "2023-01",
         "valor": 889.73
       },
@@ -1789,6 +1981,10 @@
       {
         "periodo": "2026-11",
         "valor": 1105.639
+      },
+      {
+        "periodo": "2026-12",
+        "valor": 1125.21
       }
     ],
     "uf": [
@@ -2561,6 +2757,54 @@
         "valor": 34948.7423
       },
       {
+        "periodo": "2023-01",
+        "valor": 35227.2365
+      },
+      {
+        "periodo": "2023-02",
+        "valor": 35382.1418
+      },
+      {
+        "periodo": "2023-03",
+        "valor": 35579.6184
+      },
+      {
+        "periodo": "2023-04",
+        "valor": 35666.6533
+      },
+      {
+        "periodo": "2023-05",
+        "valor": 35969.5342
+      },
+      {
+        "periodo": "2023-06",
+        "valor": 36069.313
+      },
+      {
+        "periodo": "2023-07",
+        "valor": 36079.8861
+      },
+      {
+        "periodo": "2023-08",
+        "valor": 36068.7035
+      },
+      {
+        "periodo": "2023-09",
+        "valor": 36175.9047
+      },
+      {
+        "periodo": "2023-10",
+        "valor": 36273.5868
+      },
+      {
+        "periodo": "2023-11",
+        "valor": 36489.395
+      },
+      {
+        "periodo": "2023-12",
+        "valor": 36669.3765
+      },
+      {
         "periodo": "2024-01",
         "valor": 36805.7258
       },
@@ -2655,6 +2899,54 @@
       {
         "periodo": "2025-12",
         "valor": 39674.8768
+      },
+      {
+        "periodo": "2026-01",
+        "valor": 39737.1119
+      },
+      {
+        "periodo": "2026-02",
+        "valor": 39724.7146
+      },
+      {
+        "periodo": "2026-03",
+        "valor": 39835.1265
+      },
+      {
+        "periodo": "2026-04",
+        "valor": 39943.715
+      },
+      {
+        "periodo": "2026-05",
+        "valor": 40361.9161
+      },
+      {
+        "periodo": "2026-06",
+        "valor": 40763.8177
+      },
+      {
+        "periodo": "2026-07",
+        "valor": 40841.6313
+      },
+      {
+        "periodo": "2026-08",
+        "valor": 40855.5403
+      },
+      {
+        "periodo": "2026-09",
+        "valor": 40946.915
+      },
+      {
+        "periodo": "2026-10",
+        "valor": 41164.69
+      },
+      {
+        "periodo": "2026-11",
+        "valor": 41342.0093
+      },
+      {
+        "periodo": "2026-12",
+        "valor": 41474.3522
       }
     ],
     "utm": [
@@ -2993,6 +3285,54 @@
       {
         "periodo": "2013-12",
         "valor": 40772.0
+      },
+      {
+        "periodo": "2014-01",
+        "valor": 40935.0
+      },
+      {
+        "periodo": "2014-02",
+        "valor": 41181.0
+      },
+      {
+        "periodo": "2014-03",
+        "valor": 41263.0
+      },
+      {
+        "periodo": "2014-04",
+        "valor": 41469.0
+      },
+      {
+        "periodo": "2014-05",
+        "valor": 41801.0
+      },
+      {
+        "periodo": "2014-06",
+        "valor": 42052.0
+      },
+      {
+        "periodo": "2014-07",
+        "valor": 42178.0
+      },
+      {
+        "periodo": "2014-08",
+        "valor": 42220.0
+      },
+      {
+        "periodo": "2014-09",
+        "valor": 42304.0
+      },
+      {
+        "periodo": "2014-10",
+        "valor": 42431.0
+      },
+      {
+        "periodo": "2014-11",
+        "valor": 42770.0
+      },
+      {
+        "periodo": "2014-12",
+        "valor": 43198.0
       },
       {
         "periodo": "2015-01",
@@ -5389,6 +5729,102 @@
       {
         "periodo": "2024-12",
         "valor": 5.15
+      },
+      {
+        "periodo": "2025-01",
+        "valor": 5.0
+      },
+      {
+        "periodo": "2025-02",
+        "valor": 5.0
+      },
+      {
+        "periodo": "2025-03",
+        "valor": 5.0
+      },
+      {
+        "periodo": "2025-04",
+        "valor": 5.0
+      },
+      {
+        "periodo": "2025-05",
+        "valor": 5.0
+      },
+      {
+        "periodo": "2025-06",
+        "valor": 5.0
+      },
+      {
+        "periodo": "2025-07",
+        "valor": 4.9773
+      },
+      {
+        "periodo": "2025-08",
+        "valor": 4.75
+      },
+      {
+        "periodo": "2025-09",
+        "valor": 4.75
+      },
+      {
+        "periodo": "2025-10",
+        "valor": 4.75
+      },
+      {
+        "periodo": "2025-11",
+        "valor": 4.75
+      },
+      {
+        "periodo": "2025-12",
+        "valor": 4.631
+      },
+      {
+        "periodo": "2026-01",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-02",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-03",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-04",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-05",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-06",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-07",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-08",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-09",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-10",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-11",
+        "valor": 4.5
+      },
+      {
+        "periodo": "2026-12",
+        "valor": 4.5
       }
     ],
     "imacec": [
@@ -7781,6 +8217,54 @@
         "valor": 4.0525
       },
       {
+        "periodo": "2025-01",
+        "valor": 4.07
+      },
+      {
+        "periodo": "2025-02",
+        "valor": 4.214
+      },
+      {
+        "periodo": "2025-03",
+        "valor": 4.4005
+      },
+      {
+        "periodo": "2025-04",
+        "valor": 4.1795
+      },
+      {
+        "periodo": "2025-05",
+        "valor": 4.319
+      },
+      {
+        "periodo": "2025-06",
+        "valor": 4.44
+      },
+      {
+        "periodo": "2025-07",
+        "valor": 4.4559
+      },
+      {
+        "periodo": "2025-08",
+        "valor": 4.379
+      },
+      {
+        "periodo": "2025-09",
+        "valor": 4.514
+      },
+      {
+        "periodo": "2025-10",
+        "valor": 4.8386
+      },
+      {
+        "periodo": "2025-11",
+        "valor": 4.8995
+      },
+      {
+        "periodo": "2025-12",
+        "valor": 5.2835
+      },
+      {
         "periodo": "2026-01",
         "valor": 5.8614
       },
@@ -8688,7 +9172,7 @@
       },
       {
         "periodo": "2026-11",
-        "valor": 69003.1271
+        "valor": 67874.9888
       }
     ]
   },
@@ -8696,10 +9180,6 @@
     "dolar": {
       "tipo": "diario",
       "puntos": [
-        {
-          "etiqueta": "2026-11-23",
-          "valor": 1017.17
-        },
         {
           "etiqueta": "2026-11-24",
           "valor": 1017.66
@@ -8719,16 +9199,16 @@
         {
           "etiqueta": "2026-11-30",
           "valor": 1033.62
+        },
+        {
+          "etiqueta": "2026-12-01",
+          "valor": 1034.97
         }
       ]
     },
     "euro": {
       "tipo": "diario",
       "puntos": [
-        {
-          "etiqueta": "2026-11-23",
-          "valor": 1116.54
-        },
         {
           "etiqueta": "2026-11-24",
           "valor": 1107.84
@@ -8748,16 +9228,16 @@
         {
           "etiqueta": "2026-11-30",
           "valor": 1130.63
+        },
+        {
+          "etiqueta": "2026-12-01",
+          "valor": 1125.21
         }
       ]
     },
     "uf": {
       "tipo": "diario",
       "puntos": [
-        {
-          "etiqueta": "2026-11-25",
-          "valor": 41405.45
-        },
         {
           "etiqueta": "2026-11-26",
           "valor": 41412.34
@@ -8777,16 +9257,16 @@
         {
           "etiqueta": "2026-11-30",
           "valor": 41439.89
+        },
+        {
+          "etiqueta": "2026-12-01",
+          "valor": 41446.78
         }
       ]
     },
     "utm": {
       "tipo": "mensual",
       "puntos": [
-        {
-          "etiqueta": "2026-06-01",
-          "valor": 71506
-        },
         {
           "etiqueta": "2026-07-01",
           "valor": 71649
@@ -8806,6 +9286,10 @@
         {
           "etiqueta": "2026-11-01",
           "valor": 72440
+        },
+        {
+          "etiqueta": "2026-12-01",
+          "valor": 72802
         }
       ]
     },
@@ -8842,10 +9326,6 @@
       "tipo": "diario",
       "puntos": [
         {
-          "etiqueta": "2026-11-23",
-          "valor": 4.5
-        },
-        {
           "etiqueta": "2026-11-24",
           "valor": 4.5
         },
@@ -8863,6 +9343,10 @@
         },
         {
           "etiqueta": "2026-11-30",
+          "valor": 4.5
+        },
+        {
+          "etiqueta": "2026-12-01",
           "valor": 4.5
         }
       ]
@@ -8929,10 +9413,6 @@
       "tipo": "diario",
       "puntos": [
         {
-          "etiqueta": "2026-11-23",
-          "valor": 5.68
-        },
-        {
           "etiqueta": "2026-11-24",
           "valor": 5.51
         },
@@ -8951,20 +9431,16 @@
         {
           "etiqueta": "2026-11-30",
           "valor": 5.38
+        },
+        {
+          "etiqueta": "2026-12-01",
+          "valor": 5.56
         }
       ]
     },
     "bitcoin": {
       "tipo": "diario",
       "puntos": [
-        {
-          "etiqueta": "2026-11-05",
-          "valor": 75988.3
-        },
-        {
-          "etiqueta": "2026-11-09",
-          "valor": 75215.41
-        },
         {
           "etiqueta": "2026-11-13",
           "valor": 68232.31
@@ -8980,6 +9456,14 @@
         {
           "etiqueta": "2026-11-25",
           "valor": 60383.43
+        },
+        {
+          "etiqueta": "2026-11-29",
+          "valor": 59978.02
+        },
+        {
+          "etiqueta": "2026-11-01",
+          "valor": 78242.98
         }
       ]
     }
@@ -13005,7 +13489,7 @@
       "Aysén del Gral. Carlos Ibáñez del Campo": {
         "93": 1659,
         "97": 1752,
-        "DI": 1649,
+        "DI": 1653,
         "KE": 1552,
         "95": 1729
       },
@@ -13053,12 +13537,6 @@
         }
       },
       "regional": {
-        "Región de Arica y Parinacota": {
-          "Palta": 2629,
-          "Tomate": 497,
-          "Cebolla": 721,
-          "Plátano": 1533
-        },
         "Región de Coquimbo": {
           "Palta": 2393,
           "Tomate": 708,
@@ -13075,26 +13553,19 @@
           "Plátano": 949,
           "Manzana": 1084
         },
-        "Región de La Araucanía": {
-          "Palta": 3245,
-          "Tomate": 1178,
-          "Papa": 720,
-          "Cebolla": 1378,
-          "Plátano": 1219,
-          "Manzana": 1550
-        },
         "Región de Ñuble": {
           "Palta": 2900,
           "Tomate": 1111,
           "Cebolla": 320,
           "Manzana": 1208
         },
-        "Región del Biobío": {
-          "Palta": 3100,
-          "Tomate": 889,
-          "Papa": 640,
-          "Cebolla": 1326,
-          "Manzana": 1062
+        "Región de Valparaíso": {
+          "Palta": 3042,
+          "Tomate": 867,
+          "Papa": 606,
+          "Cebolla": 658,
+          "Plátano": 1150,
+          "Manzana": 1074
         },
         "Región del Maule": {
           "Palta": 3033,
@@ -13112,13 +13583,26 @@
           "Plátano": 1250,
           "Manzana": 1533
         },
-        "Región de Valparaíso": {
-          "Palta": 3042,
-          "Tomate": 867,
-          "Papa": 606,
-          "Cebolla": 658,
-          "Plátano": 1150,
-          "Manzana": 1074
+        "Región de La Araucanía": {
+          "Palta": 3245,
+          "Tomate": 1178,
+          "Papa": 720,
+          "Cebolla": 1378,
+          "Plátano": 1219,
+          "Manzana": 1550
+        },
+        "Región del Biobío": {
+          "Palta": 3100,
+          "Tomate": 889,
+          "Papa": 640,
+          "Cebolla": 1326,
+          "Manzana": 1062
+        },
+        "Región de Arica y Parinacota": {
+          "Palta": 2629,
+          "Tomate": 497,
+          "Cebolla": 721,
+          "Plátano": 1533
         }
       }
     },
@@ -13151,24 +13635,11 @@
         }
       },
       "regional": {
-        "Región de La Araucanía": {
-          "Marraqueta": 2347,
-          "Asado Carnicero": 12481,
-          "Pollo Entero": 3730,
-          "Huevo blanco - Extra": 170,
-          "Leche Fluida Entera": 1166
-        },
-        "Región del Maule": {
-          "Marraqueta": 2220,
-          "Asado Carnicero": 12329,
-          "Pollo Entero": 3917,
-          "Leche Fluida Entera": 1141
-        },
-        "Región de Ñuble": {
-          "Marraqueta": 2176,
-          "Asado Carnicero": 12176,
-          "Pollo Entero": 4136,
-          "Leche Fluida Entera": 1192
+        "Región del Biobío": {
+          "Marraqueta": 2334,
+          "Asado Carnicero": 10659,
+          "Pollo Entero": 4028,
+          "Leche Fluida Entera": 1106
         },
         "Región de Valparaíso": {
           "Marraqueta": 2345,
@@ -13176,17 +13647,36 @@
           "Pollo Entero": 3772,
           "Leche Fluida Entera": 1095
         },
-        "Región Metropolitana de Santiago": {
-          "Marraqueta": 2232,
-          "Asado Carnicero": 11092,
-          "Pollo Entero": 3895,
-          "Leche Fluida Entera": 1111
+        "Región de Los Lagos": {
+          "Marraqueta": 2488,
+          "Asado Carnicero": 11485,
+          "Pollo Entero": 3409,
+          "Leche Fluida Entera": 1102
         },
-        "Región del Biobío": {
-          "Marraqueta": 2334,
-          "Asado Carnicero": 10659,
-          "Pollo Entero": 4028,
-          "Leche Fluida Entera": 1106
+        "Región de Ñuble": {
+          "Marraqueta": 2176,
+          "Asado Carnicero": 12176,
+          "Pollo Entero": 4136,
+          "Leche Fluida Entera": 1192
+        },
+        "Región de La Araucanía": {
+          "Marraqueta": 2347,
+          "Asado Carnicero": 12481,
+          "Pollo Entero": 3730,
+          "Huevo blanco - Extra": 170,
+          "Leche Fluida Entera": 1166
+        },
+        "Región de Coquimbo": {
+          "Marraqueta": 2406,
+          "Asado Carnicero": 11233,
+          "Pollo Entero": 3897,
+          "Leche Fluida Entera": 1181
+        },
+        "Región del Maule": {
+          "Marraqueta": 2220,
+          "Asado Carnicero": 12329,
+          "Pollo Entero": 3917,
+          "Leche Fluida Entera": 1141
         },
         "Región de Arica y Parinacota": {
           "Marraqueta": 2159,
@@ -13194,27 +13684,16 @@
           "Pollo Entero": 3713,
           "Leche Fluida Entera": 1159
         },
-        "Región de Los Lagos": {
-          "Marraqueta": 2488,
-          "Asado Carnicero": 11485,
-          "Pollo Entero": 3409,
-          "Leche Fluida Entera": 1102
-        },
-        "Región de Coquimbo": {
-          "Marraqueta": 2406,
-          "Asado Carnicero": 11233,
-          "Pollo Entero": 3897,
-          "Leche Fluida Entera": 1181
+        "Región Metropolitana de Santiago": {
+          "Marraqueta": 2232,
+          "Asado Carnicero": 11092,
+          "Pollo Entero": 3895,
+          "Leche Fluida Entera": 1111
         }
       }
     },
     "tendencia_mayoristas": {
       "Palta": [
-        {
-          "periodo": "2026-03",
-          "fecha": "2026-03-31",
-          "valor": 3538
-        },
         {
           "periodo": "2026-04",
           "fecha": "2026-04-30",
@@ -13258,11 +13737,6 @@
       ],
       "Tomate": [
         {
-          "periodo": "2026-03",
-          "fecha": "2026-03-31",
-          "valor": 757
-        },
-        {
           "periodo": "2026-04",
           "fecha": "2026-04-30",
           "valor": 729
@@ -13304,11 +13778,6 @@
         }
       ],
       "Papa": [
-        {
-          "periodo": "2026-03",
-          "fecha": "2026-03-31",
-          "valor": 448
-        },
         {
           "periodo": "2026-04",
           "fecha": "2026-04-30",
@@ -13352,11 +13821,6 @@
       ],
       "Cebolla": [
         {
-          "periodo": "2026-03",
-          "fecha": "2026-03-31",
-          "valor": 370
-        },
-        {
           "periodo": "2026-04",
           "fecha": "2026-04-30",
           "valor": 383
@@ -13399,11 +13863,6 @@
       ],
       "Plátano": [
         {
-          "periodo": "2026-03",
-          "fecha": "2026-03-31",
-          "valor": 1159
-        },
-        {
           "periodo": "2026-04",
           "fecha": "2026-04-30",
           "valor": 877
@@ -13445,11 +13904,6 @@
         }
       ],
       "Manzana": [
-        {
-          "periodo": "2026-03",
-          "fecha": "2026-03-31",
-          "valor": 827
-        },
         {
           "periodo": "2026-04",
           "fecha": "2026-04-30",
@@ -13495,11 +13949,6 @@
     "tendencia_consumidor": {
       "Marraqueta": [
         {
-          "periodo": "2026-03",
-          "fecha": "2026-03-27",
-          "valor": 2282
-        },
-        {
           "periodo": "2026-04",
           "fecha": "2026-04-24",
           "valor": 2285
@@ -13541,11 +13990,6 @@
         }
       ],
       "Asado Carnicero": [
-        {
-          "periodo": "2026-03",
-          "fecha": "2026-03-27",
-          "valor": 10303
-        },
         {
           "periodo": "2026-04",
           "fecha": "2026-04-24",
@@ -13589,11 +14033,6 @@
       ],
       "Pollo Entero": [
         {
-          "periodo": "2026-03",
-          "fecha": "2026-03-27",
-          "valor": 3786
-        },
-        {
           "periodo": "2026-04",
           "fecha": "2026-04-24",
           "valor": 3786
@@ -13636,11 +14075,6 @@
       ],
       "Huevo blanco - Extra": [
         {
-          "periodo": "2026-03",
-          "fecha": "2026-03-27",
-          "valor": 206
-        },
-        {
           "periodo": "2026-04",
           "fecha": "2026-04-24",
           "valor": 257
@@ -13682,11 +14116,6 @@
         }
       ],
       "Leche Fluida Entera": [
-        {
-          "periodo": "2026-03",
-          "fecha": "2026-03-27",
-          "valor": 1144
-        },
         {
           "periodo": "2026-04",
           "fecha": "2026-04-24",
@@ -13736,7 +14165,7 @@
       "periodo": "2026-12",
       "valor_actual": 5.56,
       "cambio_pct": -8.0,
-      "zscore": -1.5
+      "zscore": -1.88
     },
     "credito": {
       "recurso": "tmc",
@@ -13753,7 +14182,7 @@
       "fecha": "2026-11-27",
       "valor_actual": 11624,
       "cambio_pct": 7.04,
-      "zscore": 5.0
+      "zscore": 4.75
     }
   },
   "indice_costo_vida": {
@@ -13776,13 +14205,13 @@
       "uf": 0.16,
       "dolar": 0.12
     },
-    "valor": 100.67,
-    "fecha": "2026-11-30",
+    "valor": 100.69,
+    "fecha": "2026-12-01",
     "componentes": {
       "alimentos": -3.44,
       "bencina": 12.17,
-      "uf": 1.46,
-      "dolar": 11.28
+      "uf": 1.47,
+      "dolar": 11.43
     },
     "historial": [
       {
@@ -14340,6 +14769,10 @@
       {
         "fecha": "2026-11-30",
         "valor": 100.67
+      },
+      {
+        "fecha": "2026-12-01",
+        "valor": 100.69
       }
     ]
   }
