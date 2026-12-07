@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T21:20:25.444611+00:00",
+  "generado": "2026-12-07T22:22:28.684122+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -1022,7 +1022,7 @@
       },
       {
         "periodo": "2026-12",
-        "valor": 1030.702
+        "valor": 1030.3167
       }
     ],
     "euro": [
@@ -13564,27 +13564,20 @@
           "Cebolla": 944,
           "Plátano": 925
         },
-        "Región de La Araucanía": {
-          "Palta": 3000,
-          "Tomate": 1000,
-          "Papa": 760,
-          "Cebolla": 1306,
-          "Plátano": 953,
-          "Manzana": 1907
-        },
-        "Región de Ñuble": {
-          "Palta": 3250,
-          "Tomate": 1056,
-          "Papa": 600,
-          "Cebolla": 1000,
-          "Plátano": 925
-        },
         "Región del Maule": {
           "Palta": 2133,
           "Tomate": 653,
           "Papa": 500,
           "Cebolla": 250,
           "Manzana": 1289
+        },
+        "Región de Valparaíso": {
+          "Palta": 2967,
+          "Tomate": 850,
+          "Papa": 613,
+          "Cebolla": 851,
+          "Plátano": 925,
+          "Manzana": 972
         },
         "Región de Coquimbo": {
           "Palta": 2350,
@@ -13594,13 +13587,20 @@
           "Plátano": 975,
           "Manzana": 1154
         },
-        "Región de Valparaíso": {
-          "Palta": 2967,
-          "Tomate": 850,
-          "Papa": 613,
-          "Cebolla": 851,
-          "Plátano": 925,
-          "Manzana": 972
+        "Región de Ñuble": {
+          "Palta": 3250,
+          "Tomate": 1056,
+          "Papa": 600,
+          "Cebolla": 1000,
+          "Plátano": 925
+        },
+        "Región de La Araucanía": {
+          "Palta": 3000,
+          "Tomate": 1000,
+          "Papa": 760,
+          "Cebolla": 1306,
+          "Plátano": 953,
+          "Manzana": 1907
         },
         "Región de Los Lagos": {
           "Tomate": 1333,
@@ -13645,6 +13645,12 @@
         }
       },
       "regional": {
+        "Región del Biobío": {
+          "Marraqueta": 2296,
+          "Asado Carnicero": 10810,
+          "Pollo Entero": 4080,
+          "Leche Fluida Entera": 1102
+        },
         "Región de La Araucanía": {
           "Marraqueta": 2259,
           "Asado Carnicero": 12156,
@@ -13652,17 +13658,11 @@
           "Huevo blanco - Extra": 172,
           "Leche Fluida Entera": 1156
         },
-        "Región Metropolitana de Santiago": {
-          "Marraqueta": 2257,
-          "Asado Carnicero": 11245,
-          "Pollo Entero": 3877,
-          "Leche Fluida Entera": 1110
-        },
-        "Región del Biobío": {
-          "Marraqueta": 2296,
-          "Asado Carnicero": 10810,
-          "Pollo Entero": 4080,
-          "Leche Fluida Entera": 1102
+        "Región de Valparaíso": {
+          "Marraqueta": 2416,
+          "Asado Carnicero": 12225,
+          "Pollo Entero": 3626,
+          "Leche Fluida Entera": 1065
         },
         "Región del Maule": {
           "Marraqueta": 2288,
@@ -13670,23 +13670,23 @@
           "Pollo Entero": 3606,
           "Leche Fluida Entera": 1162
         },
-        "Región de Los Lagos": {
-          "Marraqueta": 2474,
-          "Asado Carnicero": 10896,
-          "Pollo Entero": 3248,
-          "Leche Fluida Entera": 1082
-        },
-        "Región de Valparaíso": {
-          "Marraqueta": 2416,
-          "Asado Carnicero": 12225,
-          "Pollo Entero": 3626,
-          "Leche Fluida Entera": 1065
-        },
         "Región de Coquimbo": {
           "Marraqueta": 2401,
           "Asado Carnicero": 11332,
           "Pollo Entero": 3743,
           "Leche Fluida Entera": 1152
+        },
+        "Región Metropolitana de Santiago": {
+          "Marraqueta": 2257,
+          "Asado Carnicero": 11245,
+          "Pollo Entero": 3877,
+          "Leche Fluida Entera": 1110
+        },
+        "Región de Los Lagos": {
+          "Marraqueta": 2474,
+          "Asado Carnicero": 10896,
+          "Pollo Entero": 3248,
+          "Leche Fluida Entera": 1082
         },
         "Región de Ñuble": {
           "Marraqueta": 2193,
