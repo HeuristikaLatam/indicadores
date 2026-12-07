@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T17:35:55.750313+00:00",
+  "generado": "2026-12-07T01:39:30.361029+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -13432,8 +13432,8 @@
         "KE": 1547
       },
       "Coquimbo": {
-        "93": 1608,
-        "97": 1678,
+        "93": 1607,
+        "97": 1677,
         "DI": 1542,
         "95": 1643,
         "KE": 1527
@@ -13575,14 +13575,6 @@
           "Cebolla": 1000,
           "Plátano": 925
         },
-        "Región de Coquimbo": {
-          "Palta": 2350,
-          "Tomate": 883,
-          "Papa": 740,
-          "Cebolla": 986,
-          "Plátano": 975,
-          "Manzana": 1154
-        },
         "Región de Valparaíso": {
           "Palta": 2967,
           "Tomate": 850,
@@ -13597,6 +13589,14 @@
           "Papa": 500,
           "Cebolla": 250,
           "Manzana": 1289
+        },
+        "Región de Coquimbo": {
+          "Palta": 2350,
+          "Tomate": 883,
+          "Papa": 740,
+          "Cebolla": 986,
+          "Plátano": 975,
+          "Manzana": 1154
         },
         "Región de Arica y Parinacota": {
           "Tomate": 809,
@@ -13641,11 +13641,23 @@
         }
       },
       "regional": {
-        "Región del Maule": {
-          "Marraqueta": 2288,
-          "Asado Carnicero": 12381,
-          "Pollo Entero": 3606,
-          "Leche Fluida Entera": 1162
+        "Región de Arica y Parinacota": {
+          "Marraqueta": 2193,
+          "Asado Carnicero": 10276,
+          "Pollo Entero": 3857,
+          "Leche Fluida Entera": 1144
+        },
+        "Región de Ñuble": {
+          "Marraqueta": 2193,
+          "Asado Carnicero": 11727,
+          "Pollo Entero": 3971,
+          "Leche Fluida Entera": 1167
+        },
+        "Región Metropolitana de Santiago": {
+          "Marraqueta": 2257,
+          "Asado Carnicero": 11245,
+          "Pollo Entero": 3877,
+          "Leche Fluida Entera": 1110
         },
         "Región de La Araucanía": {
           "Marraqueta": 2259,
@@ -13654,17 +13666,11 @@
           "Huevo blanco - Extra": 172,
           "Leche Fluida Entera": 1156
         },
-        "Región Metropolitana de Santiago": {
-          "Marraqueta": 2257,
-          "Asado Carnicero": 11245,
-          "Pollo Entero": 3877,
-          "Leche Fluida Entera": 1110
-        },
-        "Región de Valparaíso": {
-          "Marraqueta": 2416,
-          "Asado Carnicero": 12225,
-          "Pollo Entero": 3626,
-          "Leche Fluida Entera": 1065
+        "Región del Maule": {
+          "Marraqueta": 2288,
+          "Asado Carnicero": 12381,
+          "Pollo Entero": 3606,
+          "Leche Fluida Entera": 1162
         },
         "Región del Biobío": {
           "Marraqueta": 2296,
@@ -13672,17 +13678,11 @@
           "Pollo Entero": 4080,
           "Leche Fluida Entera": 1102
         },
-        "Región de Coquimbo": {
-          "Marraqueta": 2401,
-          "Asado Carnicero": 11332,
-          "Pollo Entero": 3743,
-          "Leche Fluida Entera": 1152
-        },
-        "Región de Ñuble": {
-          "Marraqueta": 2193,
-          "Asado Carnicero": 11727,
-          "Pollo Entero": 3971,
-          "Leche Fluida Entera": 1167
+        "Región de Valparaíso": {
+          "Marraqueta": 2416,
+          "Asado Carnicero": 12225,
+          "Pollo Entero": 3626,
+          "Leche Fluida Entera": 1065
         },
         "Región de Los Lagos": {
           "Marraqueta": 2474,
@@ -13690,11 +13690,11 @@
           "Pollo Entero": 3248,
           "Leche Fluida Entera": 1082
         },
-        "Región de Arica y Parinacota": {
-          "Marraqueta": 2193,
-          "Asado Carnicero": 10276,
-          "Pollo Entero": 3857,
-          "Leche Fluida Entera": 1144
+        "Región de Coquimbo": {
+          "Marraqueta": 2401,
+          "Asado Carnicero": 11332,
+          "Pollo Entero": 3743,
+          "Leche Fluida Entera": 1152
         }
       }
     },
@@ -14267,7 +14267,7 @@
       "dolar": 0.12
     },
     "valor": 100.23,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "componentes": {
       "alimentos": -3.67,
       "bencina": 9.98,
@@ -14853,6 +14853,10 @@
       },
       {
         "fecha": "2026-12-06",
+        "valor": 100.23
+      },
+      {
+        "fecha": "2026-12-07",
         "valor": 100.23
       }
     ]
