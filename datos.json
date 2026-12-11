@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T09:56:13.760904+00:00",
+  "generado": "2026-12-11T10:46:40.246023+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -13468,7 +13468,7 @@
         "95": 1579,
         "97": 1614,
         "DI": 1478,
-        "KE": 1436
+        "KE": 1435
       },
       "Ñuble": {
         "93": 1543,
@@ -13549,6 +13549,14 @@
         }
       },
       "regional": {
+        "Región de Coquimbo": {
+          "Palta": 2350,
+          "Tomate": 883,
+          "Papa": 740,
+          "Cebolla": 986,
+          "Plátano": 975,
+          "Manzana": 1154
+        },
         "Región Metropolitana de Santiago": {
           "Palta": 2642,
           "Tomate": 954,
@@ -13556,6 +13564,13 @@
           "Cebolla": 729,
           "Plátano": 804,
           "Manzana": 1099
+        },
+        "Región del Biobío": {
+          "Palta": 3000,
+          "Tomate": 1000,
+          "Papa": 560,
+          "Cebolla": 944,
+          "Plátano": 925
         },
         "Región de La Araucanía": {
           "Palta": 3000,
@@ -13572,20 +13587,12 @@
           "Cebolla": 1000,
           "Plátano": 925
         },
-        "Región del Biobío": {
-          "Palta": 3000,
-          "Tomate": 1000,
-          "Papa": 560,
-          "Cebolla": 944,
-          "Plátano": 925
-        },
-        "Región de Coquimbo": {
-          "Palta": 2350,
-          "Tomate": 883,
-          "Papa": 740,
-          "Cebolla": 986,
-          "Plátano": 975,
-          "Manzana": 1154
+        "Región del Maule": {
+          "Palta": 2133,
+          "Tomate": 653,
+          "Papa": 500,
+          "Cebolla": 250,
+          "Manzana": 1289
         },
         "Región de Valparaíso": {
           "Palta": 2967,
@@ -13594,13 +13601,6 @@
           "Cebolla": 851,
           "Plátano": 925,
           "Manzana": 972
-        },
-        "Región del Maule": {
-          "Palta": 2133,
-          "Tomate": 653,
-          "Papa": 500,
-          "Cebolla": 250,
-          "Manzana": 1289
         },
         "Región de Los Lagos": {
           "Tomate": 1333,
@@ -13645,6 +13645,37 @@
         }
       },
       "regional": {
+        "Región de Coquimbo": {
+          "Marraqueta": 2401,
+          "Asado Carnicero": 11332,
+          "Pollo Entero": 3743,
+          "Leche Fluida Entera": 1152
+        },
+        "Región del Maule": {
+          "Marraqueta": 2288,
+          "Asado Carnicero": 12381,
+          "Pollo Entero": 3606,
+          "Leche Fluida Entera": 1162
+        },
+        "Región de La Araucanía": {
+          "Marraqueta": 2259,
+          "Asado Carnicero": 12156,
+          "Pollo Entero": 3928,
+          "Huevo blanco - Extra": 172,
+          "Leche Fluida Entera": 1156
+        },
+        "Región de Los Lagos": {
+          "Marraqueta": 2474,
+          "Asado Carnicero": 10896,
+          "Pollo Entero": 3248,
+          "Leche Fluida Entera": 1082
+        },
+        "Región de Ñuble": {
+          "Marraqueta": 2193,
+          "Asado Carnicero": 11727,
+          "Pollo Entero": 3971,
+          "Leche Fluida Entera": 1167
+        },
         "Región de Valparaíso": {
           "Marraqueta": 2416,
           "Asado Carnicero": 12225,
@@ -13657,48 +13688,17 @@
           "Pollo Entero": 3877,
           "Leche Fluida Entera": 1110
         },
-        "Región de Ñuble": {
-          "Marraqueta": 2193,
-          "Asado Carnicero": 11727,
-          "Pollo Entero": 3971,
-          "Leche Fluida Entera": 1167
-        },
-        "Región de La Araucanía": {
-          "Marraqueta": 2259,
-          "Asado Carnicero": 12156,
-          "Pollo Entero": 3928,
-          "Huevo blanco - Extra": 172,
-          "Leche Fluida Entera": 1156
-        },
         "Región de Arica y Parinacota": {
           "Marraqueta": 2193,
           "Asado Carnicero": 10276,
           "Pollo Entero": 3857,
           "Leche Fluida Entera": 1144
         },
-        "Región de Coquimbo": {
-          "Marraqueta": 2401,
-          "Asado Carnicero": 11332,
-          "Pollo Entero": 3743,
-          "Leche Fluida Entera": 1152
-        },
         "Región del Biobío": {
           "Marraqueta": 2296,
           "Asado Carnicero": 10810,
           "Pollo Entero": 4080,
           "Leche Fluida Entera": 1102
-        },
-        "Región del Maule": {
-          "Marraqueta": 2288,
-          "Asado Carnicero": 12381,
-          "Pollo Entero": 3606,
-          "Leche Fluida Entera": 1162
-        },
-        "Región de Los Lagos": {
-          "Marraqueta": 2474,
-          "Asado Carnicero": 10896,
-          "Pollo Entero": 3248,
-          "Leche Fluida Entera": 1082
         }
       }
     },
