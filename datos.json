@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T23:39:03.219237+00:00",
+  "generado": "2026-12-20T14:01:30.326789+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -16,8 +16,8 @@
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41582.1,
-      "fecha": "2026-12-19T03:00:00.000Z"
+      "valor": 41590.13,
+      "fecha": "2026-12-20T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -9251,10 +9251,6 @@
       "tipo": "diario",
       "puntos": [
         {
-          "etiqueta": "2026-12-14",
-          "valor": 41542
-        },
-        {
           "etiqueta": "2026-12-15",
           "valor": 41550.02
         },
@@ -9273,6 +9269,10 @@
         {
           "etiqueta": "2026-12-19",
           "valor": 41582.1
+        },
+        {
+          "etiqueta": "2026-12-20",
+          "valor": 41590.13
         }
       ]
     },
@@ -13399,7 +13399,7 @@
       "93": {
         "promedio": 1552,
         "n_estaciones": 1973,
-        "fecha": "2026-12-19"
+        "fecha": "2026-12-20"
       },
       "97": {
         "promedio": 1631,
@@ -13409,17 +13409,17 @@
       "DI": {
         "promedio": 1500,
         "n_estaciones": 2011,
-        "fecha": "2026-12-19"
+        "fecha": "2026-12-20"
       },
       "95": {
         "promedio": 1589,
         "n_estaciones": 1966,
-        "fecha": "2026-12-19"
+        "fecha": "2026-12-20"
       },
       "KE": {
         "promedio": 1468,
         "n_estaciones": 1061,
-        "fecha": "2026-12-19"
+        "fecha": "2026-12-20"
       }
     },
     "regional": {
@@ -13573,6 +13573,20 @@
           "Plátano": 1054,
           "Manzana": 1056
         },
+        "Región de Coquimbo": {
+          "Palta": 2636,
+          "Tomate": 633,
+          "Papa": 700,
+          "Cebolla": 969,
+          "Plátano": 1125,
+          "Manzana": 1182
+        },
+        "Región del Biobío": {
+          "Palta": 3433,
+          "Papa": 640,
+          "Cebolla": 778,
+          "Manzana": 1438
+        },
         "Región de Los Lagos": {
           "Palta": 4450,
           "Tomate": 1241,
@@ -13589,11 +13603,13 @@
           "Plátano": 950,
           "Manzana": 1378
         },
-        "Región del Biobío": {
-          "Palta": 3433,
-          "Papa": 640,
-          "Cebolla": 778,
-          "Manzana": 1438
+        "Región de Valparaíso": {
+          "Palta": 2867,
+          "Tomate": 819,
+          "Papa": 604,
+          "Cebolla": 1039,
+          "Plátano": 1076,
+          "Manzana": 1267
         },
         "Región de La Araucanía": {
           "Palta": 2700,
@@ -13608,22 +13624,6 @@
           "Papa": 560,
           "Cebolla": 1000,
           "Plátano": 1125
-        },
-        "Región de Coquimbo": {
-          "Palta": 2636,
-          "Tomate": 633,
-          "Papa": 700,
-          "Cebolla": 969,
-          "Plátano": 1125,
-          "Manzana": 1182
-        },
-        "Región de Valparaíso": {
-          "Palta": 2867,
-          "Tomate": 819,
-          "Papa": 604,
-          "Cebolla": 1039,
-          "Plátano": 1076,
-          "Manzana": 1267
         },
         "Región de Arica y Parinacota": {
           "Tomate": 368,
@@ -13660,41 +13660,17 @@
         }
       },
       "regional": {
-        "Región de Coquimbo": {
-          "Marraqueta": 2407,
-          "Asado Carnicero": 11531,
-          "Pollo Entero": 3788,
-          "Leche Fluida Entera": 1155
-        },
-        "Región del Maule": {
-          "Marraqueta": 2293,
-          "Asado Carnicero": 12527,
-          "Pollo Entero": 3724,
-          "Leche Fluida Entera": 1142
-        },
         "Región de Ñuble": {
           "Marraqueta": 2179,
           "Asado Carnicero": 11637,
           "Pollo Entero": 4357,
           "Leche Fluida Entera": 1130
         },
-        "Región Metropolitana de Santiago": {
-          "Marraqueta": 2289,
-          "Asado Carnicero": 11583,
-          "Pollo Entero": 3985,
-          "Leche Fluida Entera": 1091
-        },
         "Región de Valparaíso": {
           "Marraqueta": 2370,
           "Asado Carnicero": 12149,
           "Pollo Entero": 3847,
           "Leche Fluida Entera": 1041
-        },
-        "Región de Arica y Parinacota": {
-          "Marraqueta": 2216,
-          "Asado Carnicero": 10797,
-          "Pollo Entero": 4031,
-          "Leche Fluida Entera": 1117
         },
         "Región de La Araucanía": {
           "Marraqueta": 2288,
@@ -13703,17 +13679,41 @@
           "Huevo blanco - Extra": 170,
           "Leche Fluida Entera": 1129
         },
+        "Región del Maule": {
+          "Marraqueta": 2293,
+          "Asado Carnicero": 12527,
+          "Pollo Entero": 3724,
+          "Leche Fluida Entera": 1142
+        },
+        "Región Metropolitana de Santiago": {
+          "Marraqueta": 2289,
+          "Asado Carnicero": 11583,
+          "Pollo Entero": 3985,
+          "Leche Fluida Entera": 1091
+        },
         "Región de Los Lagos": {
           "Marraqueta": 2359,
           "Asado Carnicero": 10823,
           "Pollo Entero": 3399,
           "Leche Fluida Entera": 1125
         },
+        "Región de Coquimbo": {
+          "Marraqueta": 2407,
+          "Asado Carnicero": 11531,
+          "Pollo Entero": 3788,
+          "Leche Fluida Entera": 1155
+        },
         "Región del Biobío": {
           "Marraqueta": 2140,
           "Asado Carnicero": 12526,
           "Pollo Entero": 4061,
           "Leche Fluida Entera": 1127
+        },
+        "Región de Arica y Parinacota": {
+          "Marraqueta": 2216,
+          "Asado Carnicero": 10797,
+          "Pollo Entero": 4031,
+          "Leche Fluida Entera": 1117
         }
       }
     },
@@ -14286,11 +14286,11 @@
       "dolar": 0.12
     },
     "valor": 100.48,
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-20",
     "componentes": {
       "alimentos": -3.03,
       "bencina": 9.84,
-      "uf": 1.81,
+      "uf": 1.82,
       "dolar": 9.03
     },
     "historial": [
@@ -14920,6 +14920,10 @@
       },
       {
         "fecha": "2026-12-19",
+        "valor": 100.48
+      },
+      {
+        "fecha": "2026-12-20",
         "valor": 100.48
       }
     ]
