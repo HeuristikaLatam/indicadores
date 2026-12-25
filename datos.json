@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T00:58:11.057263+00:00",
+  "generado": "2026-12-25T15:27:56.179760+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -16,8 +16,8 @@
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41622.24,
-      "fecha": "2026-12-24T03:00:00.000Z"
+      "valor": 41630.28,
+      "fecha": "2026-12-25T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -9251,10 +9251,6 @@
       "tipo": "diario",
       "puntos": [
         {
-          "etiqueta": "2026-12-19",
-          "valor": 41582.1
-        },
-        {
           "etiqueta": "2026-12-20",
           "valor": 41590.13
         },
@@ -9273,6 +9269,10 @@
         {
           "etiqueta": "2026-12-24",
           "valor": 41622.24
+        },
+        {
+          "etiqueta": "2026-12-25",
+          "valor": 41630.28
         }
       ]
     },
@@ -13399,27 +13399,27 @@
       "93": {
         "promedio": 1564,
         "n_estaciones": 1973,
-        "fecha": "2026-12-24"
+        "fecha": "2026-12-25"
       },
       "97": {
-        "promedio": 1660,
+        "promedio": 1661,
         "n_estaciones": 1771,
-        "fecha": "2026-12-24"
+        "fecha": "2026-12-25"
       },
       "DI": {
         "promedio": 1464,
         "n_estaciones": 2012,
-        "fecha": "2026-12-24"
+        "fecha": "2026-12-25"
       },
       "95": {
         "promedio": 1606,
         "n_estaciones": 1968,
-        "fecha": "2026-12-24"
+        "fecha": "2026-12-25"
       },
       "KE": {
         "promedio": 1474,
         "n_estaciones": 1061,
-        "fecha": "2026-12-24"
+        "fecha": "2026-12-25"
       }
     },
     "regional": {
@@ -13456,7 +13456,7 @@
         "97": 1702,
         "DI": 1509,
         "95": 1655,
-        "KE": 1495
+        "KE": 1496
       },
       "Valparaíso": {
         "93": 1546,
@@ -13481,7 +13481,7 @@
       },
       "Del Biobío": {
         "93": 1624,
-        "95": 1594,
+        "95": 1595,
         "97": 1641,
         "DI": 1448,
         "KE": 1452
@@ -13491,7 +13491,7 @@
         "97": 1636,
         "DI": 1448,
         "KE": 1446,
-        "95": 1590
+        "95": 1591
       },
       "De la Araucanía": {
         "93": 1575,
@@ -13531,8 +13531,8 @@
         "93": 1513,
         "97": 1636,
         "DI": 1428,
-        "KE": 1458,
-        "95": 1569
+        "KE": 1457,
+        "95": 1570
       }
     }
   },
@@ -13581,22 +13581,6 @@
           "Plátano": 1054,
           "Manzana": 1056
         },
-        "Región de Valparaíso": {
-          "Palta": 2867,
-          "Tomate": 819,
-          "Papa": 604,
-          "Cebolla": 1039,
-          "Plátano": 1076,
-          "Manzana": 1267
-        },
-        "Región del Maule": {
-          "Palta": 2850,
-          "Tomate": 722,
-          "Papa": 560,
-          "Cebolla": 250,
-          "Plátano": 950,
-          "Manzana": 1378
-        },
         "Región de Ñuble": {
           "Palta": 3200,
           "Papa": 560,
@@ -13611,11 +13595,27 @@
           "Plátano": 1467,
           "Manzana": 1833
         },
+        "Región del Maule": {
+          "Palta": 2850,
+          "Tomate": 722,
+          "Papa": 560,
+          "Cebolla": 250,
+          "Plátano": 950,
+          "Manzana": 1378
+        },
         "Región del Biobío": {
           "Palta": 3433,
           "Papa": 640,
           "Cebolla": 778,
           "Manzana": 1438
+        },
+        "Región de Valparaíso": {
+          "Palta": 2867,
+          "Tomate": 819,
+          "Papa": 604,
+          "Cebolla": 1039,
+          "Plátano": 1076,
+          "Manzana": 1267
         },
         "Región de Los Lagos": {
           "Palta": 4450,
@@ -13634,86 +13634,86 @@
     "consumidor": {
       "nacional": {
         "Marraqueta": {
-          "promedio": 2300,
-          "fecha": "2026-12-18",
+          "promedio": 2323,
+          "fecha": "2026-12-25",
           "unidad": "kg"
         },
         "Asado Carnicero": {
-          "promedio": 11876,
-          "fecha": "2026-12-18",
+          "promedio": 11763,
+          "fecha": "2026-12-25",
           "unidad": "kg"
         },
         "Pollo Entero": {
-          "promedio": 3912,
-          "fecha": "2026-12-18",
+          "promedio": 3991,
+          "fecha": "2026-12-25",
           "unidad": "kg"
         },
         "Huevo blanco - Extra": {
-          "promedio": 170,
-          "fecha": "2026-12-18",
+          "promedio": 168,
+          "fecha": "2026-12-25",
           "unidad": "un"
         },
         "Leche Fluida Entera": {
-          "promedio": 1109,
-          "fecha": "2026-12-18",
+          "promedio": 1108,
+          "fecha": "2026-12-25",
           "unidad": "L"
         }
       },
       "regional": {
-        "Región de Coquimbo": {
-          "Marraqueta": 2407,
-          "Asado Carnicero": 11531,
-          "Pollo Entero": 3788,
-          "Leche Fluida Entera": 1155
-        },
-        "Región de Los Lagos": {
-          "Marraqueta": 2359,
-          "Asado Carnicero": 10823,
-          "Pollo Entero": 3399,
-          "Leche Fluida Entera": 1125
-        },
-        "Región de La Araucanía": {
-          "Marraqueta": 2288,
-          "Asado Carnicero": 12327,
-          "Pollo Entero": 4033,
-          "Huevo blanco - Extra": 170,
-          "Leche Fluida Entera": 1129
-        },
-        "Región Metropolitana de Santiago": {
-          "Marraqueta": 2289,
-          "Asado Carnicero": 11583,
-          "Pollo Entero": 3985,
-          "Leche Fluida Entera": 1091
+        "Región de Valparaíso": {
+          "Marraqueta": 2425,
+          "Asado Carnicero": 11875,
+          "Pollo Entero": 4549,
+          "Leche Fluida Entera": 1056
         },
         "Región del Maule": {
-          "Marraqueta": 2293,
-          "Asado Carnicero": 12527,
-          "Pollo Entero": 3724,
-          "Leche Fluida Entera": 1142
+          "Marraqueta": 2292,
+          "Asado Carnicero": 12681,
+          "Pollo Entero": 3678,
+          "Leche Fluida Entera": 1117
         },
-        "Región de Valparaíso": {
-          "Marraqueta": 2370,
-          "Asado Carnicero": 12149,
-          "Pollo Entero": 3847,
-          "Leche Fluida Entera": 1041
-        },
-        "Región de Ñuble": {
-          "Marraqueta": 2179,
-          "Asado Carnicero": 11637,
-          "Pollo Entero": 4357,
-          "Leche Fluida Entera": 1130
+        "Región Metropolitana de Santiago": {
+          "Marraqueta": 2268,
+          "Asado Carnicero": 11374,
+          "Pollo Entero": 3941,
+          "Leche Fluida Entera": 1079
         },
         "Región del Biobío": {
-          "Marraqueta": 2140,
-          "Asado Carnicero": 12526,
-          "Pollo Entero": 4061,
+          "Marraqueta": 2190,
+          "Asado Carnicero": 12302,
+          "Pollo Entero": 3990,
+          "Leche Fluida Entera": 1120
+        },
+        "Región de La Araucanía": {
+          "Marraqueta": 2312,
+          "Asado Carnicero": 11957,
+          "Pollo Entero": 3833,
+          "Huevo blanco - Extra": 168,
+          "Leche Fluida Entera": 1142
+        },
+        "Región de Los Lagos": {
+          "Marraqueta": 2410,
+          "Asado Carnicero": 11489,
+          "Pollo Entero": 3996,
+          "Leche Fluida Entera": 1114
+        },
+        "Región de Ñuble": {
+          "Marraqueta": 2174,
+          "Asado Carnicero": 11816,
+          "Pollo Entero": 4057,
           "Leche Fluida Entera": 1127
         },
+        "Región de Coquimbo": {
+          "Marraqueta": 2453,
+          "Asado Carnicero": 11735,
+          "Pollo Entero": 3687,
+          "Leche Fluida Entera": 1152
+        },
         "Región de Arica y Parinacota": {
-          "Marraqueta": 2216,
-          "Asado Carnicero": 10797,
-          "Pollo Entero": 4031,
-          "Leche Fluida Entera": 1117
+          "Marraqueta": 2235,
+          "Asado Carnicero": 9574,
+          "Pollo Entero": 3808,
+          "Leche Fluida Entera": 1144
         }
       }
     },
@@ -14045,8 +14045,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 2300
+          "fecha": "2026-12-25",
+          "valor": 2323
         }
       ],
       "Asado Carnicero": [
@@ -14092,8 +14092,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 11876
+          "fecha": "2026-12-25",
+          "valor": 11763
         }
       ],
       "Pollo Entero": [
@@ -14139,8 +14139,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 3912
+          "fecha": "2026-12-25",
+          "valor": 3991
         }
       ],
       "Huevo blanco - Extra": [
@@ -14186,8 +14186,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 170
+          "fecha": "2026-12-25",
+          "valor": 168
         }
       ],
       "Leche Fluida Entera": [
@@ -14233,8 +14233,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 1109
+          "fecha": "2026-12-25",
+          "valor": 1108
         }
       ]
     }
@@ -14257,12 +14257,12 @@
       "zscore": 0.59
     },
     "alimentos": {
-      "tipo_canasta": "mayorista",
-      "producto": "Palta",
-      "fecha": "2026-12-18",
-      "valor_actual": 3063,
-      "cambio_pct": 17.99,
-      "zscore": 2.07
+      "tipo_canasta": "consumidor",
+      "producto": "Pollo Entero",
+      "fecha": "2026-12-25",
+      "valor_actual": 3991,
+      "cambio_pct": 3.8,
+      "zscore": 2.17
     }
   },
   "indice_costo_vida": {
@@ -14285,12 +14285,12 @@
       "uf": 0.16,
       "dolar": 0.12
     },
-    "valor": 100.63,
+    "valor": 100.76,
     "fecha": "2026-12-25",
     "componentes": {
-      "alimentos": -3.03,
+      "alimentos": -2.83,
       "bencina": 10.69,
-      "uf": 1.9,
+      "uf": 1.92,
       "dolar": 9.5
     },
     "historial": [
@@ -14944,7 +14944,7 @@
       },
       {
         "fecha": "2026-12-25",
-        "valor": 100.63
+        "valor": 100.76
       }
     ]
   }
