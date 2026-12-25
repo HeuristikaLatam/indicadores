@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T23:51:29.321325+00:00",
+  "generado": "2026-12-25T00:58:11.057263+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -5828,7 +5828,7 @@
       },
       {
         "periodo": "2026-12",
-        "valor": 4.6029
+        "valor": 4.6111
       }
     ],
     "imacec": [
@@ -13488,8 +13488,8 @@
       },
       "Ñuble": {
         "93": 1544,
-        "97": 1635,
-        "DI": 1449,
+        "97": 1636,
+        "DI": 1448,
         "KE": 1446,
         "95": 1590
       },
@@ -13597,20 +13597,6 @@
           "Plátano": 950,
           "Manzana": 1378
         },
-        "Región del Biobío": {
-          "Palta": 3433,
-          "Papa": 640,
-          "Cebolla": 778,
-          "Manzana": 1438
-        },
-        "Región de Los Lagos": {
-          "Palta": 4450,
-          "Tomate": 1241,
-          "Papa": 940,
-          "Cebolla": 1337,
-          "Plátano": 1175,
-          "Manzana": 1631
-        },
         "Región de Ñuble": {
           "Palta": 3200,
           "Papa": 560,
@@ -13624,6 +13610,20 @@
           "Cebolla": 1125,
           "Plátano": 1467,
           "Manzana": 1833
+        },
+        "Región del Biobío": {
+          "Palta": 3433,
+          "Papa": 640,
+          "Cebolla": 778,
+          "Manzana": 1438
+        },
+        "Región de Los Lagos": {
+          "Palta": 4450,
+          "Tomate": 1241,
+          "Papa": 940,
+          "Cebolla": 1337,
+          "Plátano": 1175,
+          "Manzana": 1631
         },
         "Región de Arica y Parinacota": {
           "Tomate": 368,
@@ -13666,6 +13666,12 @@
           "Pollo Entero": 3788,
           "Leche Fluida Entera": 1155
         },
+        "Región de Los Lagos": {
+          "Marraqueta": 2359,
+          "Asado Carnicero": 10823,
+          "Pollo Entero": 3399,
+          "Leche Fluida Entera": 1125
+        },
         "Región de La Araucanía": {
           "Marraqueta": 2288,
           "Asado Carnicero": 12327,
@@ -13679,29 +13685,23 @@
           "Pollo Entero": 3985,
           "Leche Fluida Entera": 1091
         },
-        "Región de Valparaíso": {
-          "Marraqueta": 2370,
-          "Asado Carnicero": 12149,
-          "Pollo Entero": 3847,
-          "Leche Fluida Entera": 1041
-        },
         "Región del Maule": {
           "Marraqueta": 2293,
           "Asado Carnicero": 12527,
           "Pollo Entero": 3724,
           "Leche Fluida Entera": 1142
         },
+        "Región de Valparaíso": {
+          "Marraqueta": 2370,
+          "Asado Carnicero": 12149,
+          "Pollo Entero": 3847,
+          "Leche Fluida Entera": 1041
+        },
         "Región de Ñuble": {
           "Marraqueta": 2179,
           "Asado Carnicero": 11637,
           "Pollo Entero": 4357,
           "Leche Fluida Entera": 1130
-        },
-        "Región de Los Lagos": {
-          "Marraqueta": 2359,
-          "Asado Carnicero": 10823,
-          "Pollo Entero": 3399,
-          "Leche Fluida Entera": 1125
         },
         "Región del Biobío": {
           "Marraqueta": 2140,
@@ -14286,7 +14286,7 @@
       "dolar": 0.12
     },
     "valor": 100.63,
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-25",
     "componentes": {
       "alimentos": -3.03,
       "bencina": 10.69,
@@ -14940,6 +14940,10 @@
       },
       {
         "fecha": "2026-12-24",
+        "valor": 100.63
+      },
+      {
+        "fecha": "2026-12-25",
         "valor": 100.63
       }
     ]
