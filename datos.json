@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T16:10:14.214003+00:00",
+  "generado": "2026-12-26T00:45:08.352286+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -13439,7 +13439,7 @@
       },
       "Antofagasta": {
         "93": 1643,
-        "97": 1725,
+        "97": 1724,
         "DI": 1531,
         "KE": 1622,
         "95": 1685
@@ -13467,7 +13467,7 @@
       },
       "Del Libertador Gral. Bernardo O’Higgins": {
         "93": 1571,
-        "97": 1663,
+        "97": 1664,
         "DI": 1480,
         "KE": 1484,
         "95": 1614
@@ -13480,9 +13480,9 @@
         "95": 1590
       },
       "Del Biobío": {
-        "93": 1624,
+        "93": 1625,
         "95": 1595,
-        "97": 1641,
+        "97": 1642,
         "DI": 1448,
         "KE": 1452
       },
@@ -13540,94 +13540,95 @@
     "mayoristas": {
       "nacional": {
         "Palta": {
-          "promedio": 3063,
-          "fecha": "2026-12-18"
+          "promedio": 3259,
+          "fecha": "2026-12-24"
         },
         "Tomate": {
-          "promedio": 800,
-          "fecha": "2026-12-18"
+          "promedio": 1411,
+          "fecha": "2026-12-24"
         },
         "Papa": {
-          "promedio": 649,
-          "fecha": "2026-12-18"
+          "promedio": 622,
+          "fecha": "2026-12-24"
         },
         "Cebolla": {
-          "promedio": 698,
-          "fecha": "2026-12-18"
+          "promedio": 704,
+          "fecha": "2026-12-24"
         },
         "Plátano": {
-          "promedio": 1147,
-          "fecha": "2026-12-18"
+          "promedio": 1059,
+          "fecha": "2026-12-24"
         },
         "Manzana": {
-          "promedio": 1399,
-          "fecha": "2026-12-18"
+          "promedio": 1361,
+          "fecha": "2026-12-24"
         }
       },
       "regional": {
-        "Región de Coquimbo": {
-          "Palta": 2636,
-          "Tomate": 633,
-          "Papa": 700,
-          "Cebolla": 969,
-          "Plátano": 1125,
-          "Manzana": 1182
+        "Región de Valparaíso": {
+          "Palta": 2700,
+          "Tomate": 1272,
+          "Papa": 605,
+          "Cebolla": 948,
+          "Plátano": 1025,
+          "Manzana": 1300
         },
-        "Región del Maule": {
-          "Palta": 2850,
-          "Tomate": 722,
-          "Papa": 560,
-          "Cebolla": 250,
-          "Plátano": 950,
-          "Manzana": 1378
+        "Región de Coquimbo": {
+          "Palta": 2900,
+          "Tomate": 972,
+          "Papa": 700,
+          "Cebolla": 922,
+          "Plátano": 1075,
+          "Manzana": 1162
         },
         "Región Metropolitana de Santiago": {
-          "Palta": 3120,
-          "Tomate": 775,
-          "Papa": 636,
-          "Cebolla": 289,
-          "Plátano": 1054,
-          "Manzana": 1056
+          "Palta": 3296,
+          "Tomate": 1446,
+          "Papa": 611,
+          "Cebolla": 332,
+          "Plátano": 827,
+          "Manzana": 1313
         },
-        "Región de Valparaíso": {
-          "Palta": 2867,
-          "Tomate": 819,
-          "Papa": 604,
-          "Cebolla": 1039,
-          "Plátano": 1076,
-          "Manzana": 1267
-        },
-        "Región de La Araucanía": {
-          "Palta": 2700,
-          "Tomate": 1080,
-          "Papa": 760,
-          "Cebolla": 1125,
-          "Plátano": 1467,
-          "Manzana": 1833
-        },
-        "Región de Ñuble": {
-          "Palta": 3200,
-          "Papa": 560,
-          "Cebolla": 1000,
-          "Plátano": 1125
+        "Región del Maule": {
+          "Palta": 3400,
+          "Tomate": 1044,
+          "Papa": 440,
+          "Cebolla": 280,
+          "Manzana": 1444
         },
         "Región del Biobío": {
-          "Palta": 3433,
-          "Papa": 640,
-          "Cebolla": 778,
-          "Manzana": 1438
+          "Palta": 3350,
+          "Tomate": 1389,
+          "Papa": 800,
+          "Cebolla": 889,
+          "Manzana": 1188
         },
         "Región de Los Lagos": {
-          "Palta": 4450,
-          "Tomate": 1241,
-          "Papa": 940,
-          "Cebolla": 1337,
-          "Plátano": 1175,
-          "Manzana": 1631
+          "Palta": 5000,
+          "Tomate": 1833,
+          "Papa": 880,
+          "Plátano": 1300,
+          "Manzana": 1867
+        },
+        "Región de La Araucanía": {
+          "Palta": 3600,
+          "Tomate": 1797,
+          "Papa": 760,
+          "Cebolla": 775,
+          "Plátano": 1450,
+          "Manzana": 1685
+        },
+        "Región de Ñuble": {
+          "Palta": 3231,
+          "Tomate": 1306,
+          "Papa": 560,
+          "Cebolla": 944,
+          "Plátano": 975,
+          "Manzana": 1333
         },
         "Región de Arica y Parinacota": {
-          "Tomate": 368,
-          "Cebolla": 869
+          "Cebolla": 1382,
+          "Plátano": 1000
         }
       }
     },
@@ -13660,11 +13661,29 @@
         }
       },
       "regional": {
-        "Región Metropolitana de Santiago": {
-          "Marraqueta": 2268,
-          "Asado Carnicero": 11374,
-          "Pollo Entero": 3941,
-          "Leche Fluida Entera": 1079
+        "Región de Los Lagos": {
+          "Marraqueta": 2410,
+          "Asado Carnicero": 11489,
+          "Pollo Entero": 3996,
+          "Leche Fluida Entera": 1114
+        },
+        "Región de Ñuble": {
+          "Marraqueta": 2174,
+          "Asado Carnicero": 11816,
+          "Pollo Entero": 4057,
+          "Leche Fluida Entera": 1127
+        },
+        "Región de Arica y Parinacota": {
+          "Marraqueta": 2235,
+          "Asado Carnicero": 9574,
+          "Pollo Entero": 3808,
+          "Leche Fluida Entera": 1144
+        },
+        "Región del Maule": {
+          "Marraqueta": 2292,
+          "Asado Carnicero": 12681,
+          "Pollo Entero": 3678,
+          "Leche Fluida Entera": 1117
         },
         "Región de La Araucanía": {
           "Marraqueta": 2312,
@@ -13672,6 +13691,12 @@
           "Pollo Entero": 3833,
           "Huevo blanco - Extra": 168,
           "Leche Fluida Entera": 1142
+        },
+        "Región Metropolitana de Santiago": {
+          "Marraqueta": 2268,
+          "Asado Carnicero": 11374,
+          "Pollo Entero": 3941,
+          "Leche Fluida Entera": 1079
         },
         "Región del Biobío": {
           "Marraqueta": 2190,
@@ -13684,30 +13709,6 @@
           "Asado Carnicero": 11875,
           "Pollo Entero": 4549,
           "Leche Fluida Entera": 1056
-        },
-        "Región de Ñuble": {
-          "Marraqueta": 2174,
-          "Asado Carnicero": 11816,
-          "Pollo Entero": 4057,
-          "Leche Fluida Entera": 1127
-        },
-        "Región del Maule": {
-          "Marraqueta": 2292,
-          "Asado Carnicero": 12681,
-          "Pollo Entero": 3678,
-          "Leche Fluida Entera": 1117
-        },
-        "Región de Arica y Parinacota": {
-          "Marraqueta": 2235,
-          "Asado Carnicero": 9574,
-          "Pollo Entero": 3808,
-          "Leche Fluida Entera": 1144
-        },
-        "Región de Los Lagos": {
-          "Marraqueta": 2410,
-          "Asado Carnicero": 11489,
-          "Pollo Entero": 3996,
-          "Leche Fluida Entera": 1114
         },
         "Región de Coquimbo": {
           "Marraqueta": 2453,
@@ -13761,8 +13762,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 3063
+          "fecha": "2026-12-24",
+          "valor": 3259
         }
       ],
       "Tomate": [
@@ -13808,8 +13809,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 800
+          "fecha": "2026-12-24",
+          "valor": 1411
         }
       ],
       "Papa": [
@@ -13855,8 +13856,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 649
+          "fecha": "2026-12-24",
+          "valor": 622
         }
       ],
       "Cebolla": [
@@ -13902,8 +13903,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 698
+          "fecha": "2026-12-24",
+          "valor": 704
         }
       ],
       "Plátano": [
@@ -13949,8 +13950,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 1147
+          "fecha": "2026-12-24",
+          "valor": 1059
         }
       ],
       "Manzana": [
@@ -13996,8 +13997,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-18",
-          "valor": 1399
+          "fecha": "2026-12-24",
+          "valor": 1361
         }
       ]
     },
@@ -14257,12 +14258,12 @@
       "zscore": 0.59
     },
     "alimentos": {
-      "tipo_canasta": "consumidor",
-      "producto": "Pollo Entero",
-      "fecha": "2026-12-25",
-      "valor_actual": 3991,
-      "cambio_pct": 3.8,
-      "zscore": 2.17
+      "tipo_canasta": "mayorista",
+      "producto": "Tomate",
+      "fecha": "2026-12-24",
+      "valor_actual": 1411,
+      "cambio_pct": 56.43,
+      "zscore": 3.89
     }
   },
   "indice_costo_vida": {
@@ -14286,7 +14287,7 @@
       "dolar": 0.12
     },
     "valor": 100.76,
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-26",
     "componentes": {
       "alimentos": -2.83,
       "bencina": 10.69,
@@ -14944,6 +14945,10 @@
       },
       {
         "fecha": "2026-12-25",
+        "valor": 100.76
+      },
+      {
+        "fecha": "2026-12-26",
         "valor": 100.76
       }
     ]
