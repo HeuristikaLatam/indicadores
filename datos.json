@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T15:56:34.466799+00:00",
+  "generado": "2026-12-31T16:56:17.037344+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -13401,27 +13401,27 @@
   "combustibles": {
     "nacional": {
       "93": {
-        "promedio": 1564,
+        "promedio": 1572,
         "n_estaciones": 1975,
         "fecha": "2026-12-31"
       },
       "97": {
-        "promedio": 1662,
+        "promedio": 1670,
         "n_estaciones": 1772,
         "fecha": "2026-12-31"
       },
       "DI": {
-        "promedio": 1462,
+        "promedio": 1469,
         "n_estaciones": 2012,
         "fecha": "2026-12-31"
       },
       "95": {
-        "promedio": 1607,
+        "promedio": 1614,
         "n_estaciones": 1969,
         "fecha": "2026-12-31"
       },
       "KE": {
-        "promedio": 1488,
+        "promedio": 1582,
         "n_estaciones": 1061,
         "fecha": "2026-12-31"
       }
@@ -13445,7 +13445,7 @@
         "93": 1643,
         "97": 1725,
         "DI": 1530,
-        "KE": 1641,
+        "KE": 1644,
         "95": 1685
       },
       "Atacama": {
@@ -13467,14 +13467,14 @@
         "97": 1658,
         "DI": 1452,
         "95": 1601,
-        "KE": 1483
+        "KE": 1484
       },
       "Del Libertador Gral. Bernardo O’Higgins": {
         "93": 1571,
         "97": 1664,
-        "DI": 1479,
+        "DI": 1478,
         "KE": 1497,
-        "95": 1614
+        "95": 1615
       },
       "Del Maule": {
         "93": 1546,
@@ -13485,7 +13485,7 @@
       },
       "Del Biobío": {
         "93": 1548,
-        "95": 1595,
+        "95": 1596,
         "97": 1643,
         "DI": 1446,
         "KE": 1468
@@ -13494,7 +13494,7 @@
         "93": 1545,
         "97": 1639,
         "DI": 1444,
-        "KE": 1458,
+        "KE": 1459,
         "95": 1592
       },
       "De la Araucanía": {
@@ -13502,7 +13502,7 @@
         "97": 1665,
         "DI": 1470,
         "95": 1620,
-        "KE": 1500
+        "KE": 1503
       },
       "De los Ríos": {
         "93": 1607,
@@ -13512,11 +13512,11 @@
         "95": 1652
       },
       "De los Lagos": {
-        "93": 1611,
-        "97": 1690,
-        "DI": 1514,
-        "KE": 1549,
-        "95": 1654
+        "93": 1722,
+        "97": 1810,
+        "DI": 1617,
+        "KE": 1550,
+        "95": 1766
       },
       "Aysén del Gral. Carlos Ibáñez del Campo": {
         "93": 1634,
@@ -13535,7 +13535,7 @@
         "93": 1536,
         "97": 1638,
         "DI": 1426,
-        "KE": 1471,
+        "KE": 1721,
         "95": 1570
       }
     }
@@ -13569,13 +13569,12 @@
         }
       },
       "regional": {
-        "Región de La Araucanía": {
-          "Palta": 3600,
-          "Tomate": 1797,
-          "Papa": 760,
-          "Cebolla": 775,
-          "Plátano": 1450,
-          "Manzana": 1685
+        "Región del Maule": {
+          "Palta": 3400,
+          "Tomate": 1044,
+          "Papa": 440,
+          "Cebolla": 280,
+          "Manzana": 1444
         },
         "Región Metropolitana de Santiago": {
           "Palta": 3296,
@@ -13585,13 +13584,12 @@
           "Plátano": 827,
           "Manzana": 1313
         },
-        "Región de Ñuble": {
-          "Palta": 3231,
-          "Tomate": 1306,
-          "Papa": 560,
-          "Cebolla": 944,
-          "Plátano": 975,
-          "Manzana": 1333
+        "Región de Los Lagos": {
+          "Palta": 5000,
+          "Tomate": 1833,
+          "Papa": 880,
+          "Plátano": 1300,
+          "Manzana": 1867
         },
         "Región del Biobío": {
           "Palta": 3350,
@@ -13600,27 +13598,21 @@
           "Cebolla": 889,
           "Manzana": 1188
         },
-        "Región del Maule": {
-          "Palta": 3400,
-          "Tomate": 1044,
-          "Papa": 440,
-          "Cebolla": 280,
-          "Manzana": 1444
+        "Región de Ñuble": {
+          "Palta": 3231,
+          "Tomate": 1306,
+          "Papa": 560,
+          "Cebolla": 944,
+          "Plátano": 975,
+          "Manzana": 1333
         },
-        "Región de Los Lagos": {
-          "Palta": 5000,
-          "Tomate": 1833,
-          "Papa": 880,
-          "Plátano": 1300,
-          "Manzana": 1867
-        },
-        "Región de Valparaíso": {
-          "Palta": 2700,
-          "Tomate": 1272,
-          "Papa": 605,
-          "Cebolla": 948,
-          "Plátano": 1025,
-          "Manzana": 1300
+        "Región de La Araucanía": {
+          "Palta": 3600,
+          "Tomate": 1797,
+          "Papa": 760,
+          "Cebolla": 775,
+          "Plátano": 1450,
+          "Manzana": 1685
         },
         "Región de Coquimbo": {
           "Palta": 2900,
@@ -13629,6 +13621,14 @@
           "Cebolla": 922,
           "Plátano": 1075,
           "Manzana": 1162
+        },
+        "Región de Valparaíso": {
+          "Palta": 2700,
+          "Tomate": 1272,
+          "Papa": 605,
+          "Cebolla": 948,
+          "Plátano": 1025,
+          "Manzana": 1300
         },
         "Región de Arica y Parinacota": {
           "Cebolla": 1382,
@@ -13671,19 +13671,6 @@
           "Pollo Entero": 3941,
           "Leche Fluida Entera": 1079
         },
-        "Región de La Araucanía": {
-          "Marraqueta": 2312,
-          "Asado Carnicero": 11957,
-          "Pollo Entero": 3833,
-          "Huevo blanco - Extra": 168,
-          "Leche Fluida Entera": 1142
-        },
-        "Región de Los Lagos": {
-          "Marraqueta": 2410,
-          "Asado Carnicero": 11489,
-          "Pollo Entero": 3996,
-          "Leche Fluida Entera": 1114
-        },
         "Región de Valparaíso": {
           "Marraqueta": 2425,
           "Asado Carnicero": 11875,
@@ -13696,11 +13683,17 @@
           "Pollo Entero": 3808,
           "Leche Fluida Entera": 1144
         },
-        "Región del Biobío": {
-          "Marraqueta": 2190,
-          "Asado Carnicero": 12302,
-          "Pollo Entero": 3990,
-          "Leche Fluida Entera": 1120
+        "Región de Los Lagos": {
+          "Marraqueta": 2410,
+          "Asado Carnicero": 11489,
+          "Pollo Entero": 3996,
+          "Leche Fluida Entera": 1114
+        },
+        "Región de Coquimbo": {
+          "Marraqueta": 2453,
+          "Asado Carnicero": 11735,
+          "Pollo Entero": 3687,
+          "Leche Fluida Entera": 1152
         },
         "Región del Maule": {
           "Marraqueta": 2292,
@@ -13708,11 +13701,18 @@
           "Pollo Entero": 3678,
           "Leche Fluida Entera": 1117
         },
-        "Región de Coquimbo": {
-          "Marraqueta": 2453,
-          "Asado Carnicero": 11735,
-          "Pollo Entero": 3687,
-          "Leche Fluida Entera": 1152
+        "Región de La Araucanía": {
+          "Marraqueta": 2312,
+          "Asado Carnicero": 11957,
+          "Pollo Entero": 3833,
+          "Huevo blanco - Extra": 168,
+          "Leche Fluida Entera": 1142
+        },
+        "Región del Biobío": {
+          "Marraqueta": 2190,
+          "Asado Carnicero": 12302,
+          "Pollo Entero": 3990,
+          "Leche Fluida Entera": 1120
         },
         "Región de Ñuble": {
           "Marraqueta": 2174,
@@ -14290,11 +14290,11 @@
       "uf": 0.16,
       "dolar": 0.12
     },
-    "valor": 100.84,
+    "valor": 100.9,
     "fecha": "2026-12-31",
     "componentes": {
       "alimentos": -2.83,
-      "bencina": 10.69,
+      "bencina": 11.25,
       "uf": 2.04,
       "dolar": 10.02
     },
@@ -14973,7 +14973,7 @@
       },
       {
         "fecha": "2026-12-31",
-        "valor": 100.84
+        "valor": 100.9
       }
     ]
   }
