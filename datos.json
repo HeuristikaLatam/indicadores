@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T01:44:46.514749+00:00",
+  "generado": "2027-01-01T16:18:54.911370+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -16,14 +16,14 @@
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41678.5,
-      "fecha": "2026-12-31T03:00:00.000Z"
+      "valor": 41686.55,
+      "fecha": "2027-01-01T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
       "unidad": "Pesos",
-      "valor": 72802,
-      "fecha": "2026-12-01T03:00:00.000Z"
+      "valor": 73239,
+      "fecha": "2027-01-01T03:00:00.000Z"
     },
     "ipc": {
       "nombre": "Indice de Precios al Consumidor (IPC)",
@@ -2811,6 +2811,10 @@
       {
         "periodo": "2026-12",
         "valor": 41559.3855
+      },
+      {
+        "periodo": "2027-01",
+        "valor": 41718.7433
       }
     ],
     "utm": [
@@ -8939,10 +8943,6 @@
       "tipo": "diario",
       "puntos": [
         {
-          "etiqueta": "2026-12-26",
-          "valor": 41638.31
-        },
-        {
           "etiqueta": "2026-12-27",
           "valor": 41646.35
         },
@@ -8961,16 +8961,16 @@
         {
           "etiqueta": "2026-12-31",
           "valor": 41678.5
+        },
+        {
+          "etiqueta": "2027-01-01",
+          "valor": 41686.55
         }
       ]
     },
     "utm": {
       "tipo": "mensual",
       "puntos": [
-        {
-          "etiqueta": "2026-07-01",
-          "valor": 71649
-        },
         {
           "etiqueta": "2026-08-01",
           "valor": 71649
@@ -8990,6 +8990,10 @@
         {
           "etiqueta": "2026-12-01",
           "valor": 72802
+        },
+        {
+          "etiqueta": "2027-01-01",
+          "valor": 73239
         }
       ]
     },
@@ -12895,27 +12899,27 @@
       "93": {
         "promedio": 1572,
         "n_estaciones": 1975,
-        "fecha": "2026-12-31"
+        "fecha": "2027-01-01"
       },
       "97": {
         "promedio": 1670,
         "n_estaciones": 1772,
-        "fecha": "2026-12-31"
+        "fecha": "2027-01-01"
       },
       "DI": {
         "promedio": 1469,
         "n_estaciones": 2012,
-        "fecha": "2026-12-31"
+        "fecha": "2027-01-01"
       },
       "95": {
         "promedio": 1615,
         "n_estaciones": 1969,
-        "fecha": "2026-12-31"
+        "fecha": "2027-01-01"
       },
       "KE": {
         "promedio": 1584,
         "n_estaciones": 1061,
-        "fecha": "2026-12-31"
+        "fecha": "2027-01-01"
       }
     },
     "regional": {
@@ -12952,7 +12956,7 @@
         "97": 1703,
         "DI": 1508,
         "95": 1656,
-        "KE": 1510
+        "KE": 1512
       },
       "Valparaíso": {
         "93": 1546,
@@ -12999,7 +13003,7 @@
       "De los Ríos": {
         "93": 1607,
         "97": 1690,
-        "DI": 1499,
+        "DI": 1498,
         "KE": 1527,
         "95": 1652
       },
@@ -13336,6 +13340,11 @@
           "periodo": "2026-12",
           "fecha": "2026-12-25",
           "valor": 2323
+        },
+        {
+          "periodo": "2027-01",
+          "fecha": "2027-01-01",
+          "valor": 2324
         }
       ],
       "Asado Carnicero": [
@@ -13377,7 +13386,12 @@
         {
           "periodo": "2026-12",
           "fecha": "2026-12-25",
-          "valor": 11763
+          "valor": 11800
+        },
+        {
+          "periodo": "2027-01",
+          "fecha": "2027-01-01",
+          "valor": 11448
         }
       ],
       "Pollo Entero": [
@@ -13420,6 +13434,11 @@
           "periodo": "2026-12",
           "fecha": "2026-12-25",
           "valor": 3991
+        },
+        {
+          "periodo": "2027-01",
+          "fecha": "2027-01-01",
+          "valor": 4099
         }
       ],
       "Huevo blanco - Extra": [
@@ -13462,6 +13481,11 @@
           "periodo": "2026-12",
           "fecha": "2026-12-25",
           "valor": 168
+        },
+        {
+          "periodo": "2027-01",
+          "fecha": "2027-01-01",
+          "valor": 167
         }
       ],
       "Leche Fluida Entera": [
@@ -13504,6 +13528,11 @@
           "periodo": "2026-12",
           "fecha": "2026-12-25",
           "valor": 1108
+        },
+        {
+          "periodo": "2027-01",
+          "fecha": "2027-01-01",
+          "valor": 1119
         }
       ]
     }
@@ -13554,12 +13583,12 @@
       "uf": 0.16,
       "dolar": 0.12
     },
-    "valor": 102.65,
+    "valor": 102.66,
     "fecha": "2027-01-01",
     "componentes": {
       "alimentos": 0.0,
       "bencina": 11.25,
-      "uf": 2.04,
+      "uf": 2.06,
       "dolar": 10.02
     },
     "historial": [
@@ -14241,7 +14270,7 @@
       },
       {
         "fecha": "2027-01-01",
-        "valor": 102.65
+        "valor": 102.66
       }
     ]
   }
