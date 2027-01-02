@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T17:01:48.921261+00:00",
+  "generado": "2027-01-02T01:00:49.957904+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -12907,13 +12907,13 @@
         "fecha": "2027-01-01"
       },
       "DI": {
-        "promedio": 1469,
-        "n_estaciones": 2012,
+        "promedio": 1468,
+        "n_estaciones": 2013,
         "fecha": "2027-01-01"
       },
       "95": {
         "promedio": 1615,
-        "n_estaciones": 1969,
+        "n_estaciones": 1970,
         "fecha": "2027-01-01"
       },
       "KE": {
@@ -13084,8 +13084,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-24",
-          "valor": 3259
+          "fecha": "2026-12-31",
+          "valor": 3275
         }
       ],
       "Tomate": [
@@ -13126,8 +13126,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-24",
-          "valor": 1411
+          "fecha": "2026-12-31",
+          "valor": 1301
         }
       ],
       "Papa": [
@@ -13168,8 +13168,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-24",
-          "valor": 622
+          "fecha": "2026-12-31",
+          "valor": 548
         }
       ],
       "Cebolla": [
@@ -13210,8 +13210,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-24",
-          "valor": 704
+          "fecha": "2026-12-31",
+          "valor": 783
         }
       ],
       "Plátano": [
@@ -13252,8 +13252,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-24",
-          "valor": 1059
+          "fecha": "2026-12-31",
+          "valor": 1254
         }
       ],
       "Manzana": [
@@ -13294,8 +13294,8 @@
         },
         {
           "periodo": "2026-12",
-          "fecha": "2026-12-24",
-          "valor": 1361
+          "fecha": "2026-12-31",
+          "valor": 1832
         }
       ]
     },
@@ -13556,11 +13556,11 @@
     },
     "alimentos": {
       "tipo_canasta": "mayorista",
-      "producto": "Tomate",
-      "fecha": "2026-12-24",
-      "valor_actual": 1411,
-      "cambio_pct": 56.43,
-      "zscore": 3.59
+      "producto": "Manzana",
+      "fecha": "2026-12-31",
+      "valor_actual": 1832,
+      "cambio_pct": 42.35,
+      "zscore": 3.1
     }
   },
   "indice_costo_vida": {
@@ -13584,7 +13584,7 @@
       "dolar": 0.12
     },
     "valor": 102.66,
-    "fecha": "2027-01-01",
+    "fecha": "2027-01-02",
     "componentes": {
       "alimentos": 0.0,
       "bencina": 11.25,
@@ -14270,6 +14270,10 @@
       },
       {
         "fecha": "2027-01-01",
+        "valor": 102.66
+      },
+      {
+        "fecha": "2027-01-02",
         "valor": 102.66
       }
     ]
