@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T15:00:56.038142+00:00",
+  "generado": "2027-01-02T15:56:30.476428+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -12917,7 +12917,7 @@
         "fecha": "2027-01-02"
       },
       "KE": {
-        "promedio": 1584,
+        "promedio": 1585,
         "n_estaciones": 1061,
         "fecha": "2027-01-02"
       }
@@ -12963,7 +12963,7 @@
         "97": 1658,
         "DI": 1452,
         "95": 1601,
-        "KE": 1485
+        "KE": 1486
       },
       "Del Libertador Gral. Bernardo O’Higgins": {
         "93": 1571,
