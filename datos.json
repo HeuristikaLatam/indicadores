@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T01:00:49.957904+00:00",
+  "generado": "2027-01-02T01:45:47.593497+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -12907,7 +12907,7 @@
         "fecha": "2027-01-01"
       },
       "DI": {
-        "promedio": 1468,
+        "promedio": 1469,
         "n_estaciones": 2013,
         "fecha": "2027-01-01"
       },
