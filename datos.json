@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T01:45:47.593497+00:00",
+  "generado": "2027-01-02T15:00:56.038142+00:00",
   "macro": {
     "dolar": {
       "nombre": "Dólar observado",
@@ -16,8 +16,8 @@
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41686.55,
-      "fecha": "2027-01-01T03:00:00.000Z"
+      "valor": 41694.59,
+      "fecha": "2027-01-02T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -8943,10 +8943,6 @@
       "tipo": "diario",
       "puntos": [
         {
-          "etiqueta": "2026-12-27",
-          "valor": 41646.35
-        },
-        {
           "etiqueta": "2026-12-28",
           "valor": 41654.38
         },
@@ -8965,6 +8961,10 @@
         {
           "etiqueta": "2027-01-01",
           "valor": 41686.55
+        },
+        {
+          "etiqueta": "2027-01-02",
+          "valor": 41694.59
         }
       ]
     },
@@ -12899,27 +12899,27 @@
       "93": {
         "promedio": 1572,
         "n_estaciones": 1975,
-        "fecha": "2027-01-01"
+        "fecha": "2027-01-02"
       },
       "97": {
         "promedio": 1670,
         "n_estaciones": 1772,
-        "fecha": "2027-01-01"
+        "fecha": "2027-01-02"
       },
       "DI": {
         "promedio": 1469,
         "n_estaciones": 2013,
-        "fecha": "2027-01-01"
+        "fecha": "2027-01-02"
       },
       "95": {
         "promedio": 1615,
         "n_estaciones": 1970,
-        "fecha": "2027-01-01"
+        "fecha": "2027-01-02"
       },
       "KE": {
         "promedio": 1584,
         "n_estaciones": 1061,
-        "fecha": "2027-01-01"
+        "fecha": "2027-01-02"
       }
     },
     "regional": {
@@ -12954,7 +12954,7 @@
       "Coquimbo": {
         "93": 1609,
         "97": 1703,
-        "DI": 1508,
+        "DI": 1507,
         "95": 1656,
         "KE": 1512
       },
@@ -13031,7 +13031,7 @@
         "93": 1536,
         "97": 1638,
         "DI": 1426,
-        "KE": 1723,
+        "KE": 1724,
         "95": 1571
       }
     }
@@ -13588,7 +13588,7 @@
     "componentes": {
       "alimentos": 0.0,
       "bencina": 11.25,
-      "uf": 2.06,
+      "uf": 2.08,
       "dolar": 10.02
     },
     "historial": [
